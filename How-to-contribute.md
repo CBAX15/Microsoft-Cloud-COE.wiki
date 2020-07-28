@@ -1,0 +1,1 @@
+This page talks about guard rails on how to add/edit content in this WiKi and the Microsoft CoE Source control. 
